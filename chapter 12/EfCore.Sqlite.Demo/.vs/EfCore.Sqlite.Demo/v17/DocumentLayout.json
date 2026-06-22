@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\berec\\OneDrive\\1)Book - Ultimate C# for Cross Platform App Development\\code\\chapter 12\\EfCore.Sqlite.Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38C7BF5E-23F8-485A-9C43-E0EEC958D58C}|EfCore.Sqlite.Demo.csproj|c:\\users\\berec\\onedrive\\1)book - ultimate c# for cross platform app development\\code\\chapter 12\\efcore.sqlite.demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38C7BF5E-23F8-485A-9C43-E0EEC958D58C}|EfCore.Sqlite.Demo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38C7BF5E-23F8-485A-9C43-E0EEC958D58C}|EfCore.Sqlite.Demo.csproj|c:\\users\\berec\\onedrive\\1)book - ultimate c# for cross platform app development\\code\\chapter 12\\efcore.sqlite.demo\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38C7BF5E-23F8-485A-9C43-E0EEC958D58C}|EfCore.Sqlite.Demo.csproj|solutionrelative:productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38C7BF5E-23F8-485A-9C43-E0EEC958D58C}|EfCore.Sqlite.Demo.csproj|c:\\users\\berec\\onedrive\\1)book - ultimate c# for cross platform app development\\code\\chapter 12\\efcore.sqlite.demo\\migrations\\20250906195841_sku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38C7BF5E-23F8-485A-9C43-E0EEC958D58C}|EfCore.Sqlite.Demo.csproj|solutionrelative:migrations\\20250906195841_sku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\berec\\OneDrive\\1)Book - Ultimate C# for Cross Platform App Development\\code\\chapter 12\\EfCore.Sqlite.Demo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\berec\\OneDrive\\1)Book - Ultimate C# for Cross Platform App Development\\code\\chapter 12\\EfCore.Sqlite.Demo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T20:20:09.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250906195841_Sku.cs",
+              "DocumentMoniker": "C:\\Users\\berec\\OneDrive\\1)Book - Ultimate C# for Cross Platform App Development\\code\\chapter 12\\EfCore.Sqlite.Demo\\Migrations\\20250906195841_Sku.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250906195841_Sku.cs",
+              "ToolTip": "C:\\Users\\berec\\OneDrive\\1)Book - Ultimate C# for Cross Platform App Development\\code\\chapter 12\\EfCore.Sqlite.Demo\\Migrations\\20250906195841_Sku.cs",
+              "RelativeToolTip": "Migrations\\20250906195841_Sku.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T19:58:42.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\berec\\OneDrive\\1)Book - Ultimate C# for Cross Platform App Development\\code\\chapter 12\\EfCore.Sqlite.Demo\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "ProductConfiguration.cs",
+              "ToolTip": "C:\\Users\\berec\\OneDrive\\1)Book - Ultimate C# for Cross Platform App Development\\code\\chapter 12\\EfCore.Sqlite.Demo\\ProductConfiguration.cs",
+              "RelativeToolTip": "ProductConfiguration.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T19:56:33.919Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
